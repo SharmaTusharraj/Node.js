@@ -1,0 +1,18 @@
+{
+  "name": "mydevlop",
+  "version": "1.0.0",
+  "description": "nodejs_crahcourse",
+  "license": "ISC",
+  "author": "Tushar Sharma",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --env-file=.env server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "fs": "^0.0.1-security"
+  }
+}
